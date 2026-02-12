@@ -1,0 +1,7 @@
+{
+  "name": "Weight Manager Pro",
+  "description": "Professional truck weight management and calculation system for drivers and warehouse operators with offline-first storage.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
